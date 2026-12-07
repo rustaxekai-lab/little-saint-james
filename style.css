@@ -1,0 +1,109 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { font-family: Georgia, serif; line-height: 1.7; color: #1d2f36; background: #f7f1e5; }
+h1, h2, h3 { font-family: Arial, sans-serif; color: #0f4c54; }
+h2 { text-align: center; font-size: 32px; margin-bottom: 30px; }
+a { color: #0f5c63; }
+img { max-width: 100%; display: block; }
+section { padding: 50px 20px; }
+
+header { display: flex; justify-content: space-between; align-items: center; padding: 12px 30px; background: #0f4c54; }
+header a { color: white; text-decoration: none; font-family: Arial, sans-serif; }
+header a:hover { text-decoration: underline; }
+.logo { font-size: 20px; font-weight: bold; }
+nav a { margin-left: 20px; }
+
+.hero { position: relative; height: 75vh; padding: 0; }
+.hero img { width: 100%; height: 100%; object-fit: cover; }
+.hero div { position: absolute; bottom: 0; width: 100%; padding: 70px 20px 40px; text-align: center; color: white; background: linear-gradient(to top, rgba(10, 40, 46, 0.9), transparent); }
+.hero h1 { color: white; font-size: 56px; }
+.hero h2 { color: white; font-size: 26px; font-weight: normal; font-style: italic; margin-bottom: 8px; }
+
+.intro { background: #f7f1e5; text-align: center; font-size: 20px; }
+.intro p { max-width: 700px; margin: 0 auto; }
+
+.timeline { position: relative; max-width: 1050px; margin: 0 auto; }
+.timeline::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 4px; margin-left: -2px; background: #0f5c63; }
+
+.step { position: relative; display: flex; justify-content: space-between; align-items: center; margin-bottom: 60px; }
+.step:nth-child(even) { flex-direction: row-reverse; }
+.step img { width: calc(50% - 40px); height: 300px; object-fit: cover; border: 8px solid white; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2); }
+.dot { position: absolute; left: 50%; top: 50%; width: 24px; height: 24px; margin: -12px 0 0 -12px; border-radius: 50%; background: #f7f1e5; border: 5px solid #0f5c63; }
+.text { width: calc(50% - 40px); }
+.text h3 { font-size: 26px; margin-bottom: 8px; }
+.text li { margin-left: 20px; margin-bottom: 10px; }
+.step:nth-child(even) .text { text-align: right; }
+.step:nth-child(even) li { margin-left: 0; margin-right: 20px; list-style-position: inside; }
+
+.sub { text-align: center; font-style: italic; color: #5b6b70; margin: -20px 0 30px; }
+.cards { display: flex; justify-content: center; gap: 20px; max-width: 1000px; margin: 0 auto; }
+.card { flex: 1; text-align: center; background: white; padding: 24px 16px; border-radius: 8px; border-top: 5px solid #b4624a; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); }
+.card strong { display: block; font-family: Arial, sans-serif; font-size: 40px; color: #0f4c54; }
+
+.facts { background: #dfeceb; }
+.reasons { background: #fbf8f1; }
+.years { background: #f0dfc0; }
+.visit {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+.visit form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.visit label {
+  font-weight: 600;
+  margin-top: 10px;
+}
+.visit input,
+.visit textarea {
+  padding: 10px;
+  border: 1px solid #999;
+  border-radius: 6px;
+  font: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+.visit button {
+  margin-top: 16px;
+  padding: 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #125658;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+.visit button:hover {
+  background: #084b89;
+}
+#formMsg {
+  margin-top: 12px;
+}
+
+.slogans { background: #0f4c54; color: white; }
+.slogans h2 { color: white; }
+blockquote { max-width: 760px; margin: 0 auto 30px; padding: 5px 20px; border-left: 5px solid #e0b37a; }
+blockquote p { font-size: 24px; font-style: italic; }
+
+.note { background: #e9e2d3; }
+.note h2, .note p { max-width: 760px; margin-left: auto; margin-right: auto; }
+.note h2 { font-size: 24px; text-align: left; margin-bottom: 10px; }
+
+footer { background: #12303b; color: #d9e3e5; text-align: center; padding: 20px; }
+
+@media (max-width: 800px) {
+  header { flex-direction: column; }
+  .cards { flex-direction: column; }
+  .hero h1 { font-size: 36px; }
+  .timeline::before { left: 10px; }
+  .step, .step:nth-child(even) { flex-direction: column; align-items: stretch; padding-left: 40px; position: relative; }
+  .dot { position: absolute; left: 0; top: 10px; margin: 0; }
+  .step img, .text { width: 100%; }
+  .step img { height: 220px; }
+  .step:nth-child(even) .text { text-align: left; }
+  .step:nth-child(even) li { margin: 0 0 10px 20px; list-style-position: outside; }
+  .text { padding-top: 12px; }
+}
